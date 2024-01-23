@@ -1,0 +1,1 @@
+Elevate your nursing career with New Nurse Academy, LLC, a pioneer in **[Nurse Professional Development](https://newnurse-academy.com/speaking-workshops/)**. Our tailored programs empower nurses with cutting-edge knowledge and skills, fostering growth and excellence in patient care. Join us to embark on a journey of continuous learning and advancement in healthcare.
